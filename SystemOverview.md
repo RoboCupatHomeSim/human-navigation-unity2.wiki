@@ -13,7 +13,7 @@ The Human Navigation program and robot controller communicate through the basic 
 The flow of the competitive challenge is outlined below.
 1. Team member launches the ROSBridge server, SIGVerse ROSBridge server, and robot controller.
 1. The operator (Competition committee) launches human_navi.exe
-1. The test subject puts on the Oculus Quest 2.
+1. The test subject puts on the Meta Quest 2.
 1. The operator presses the session start button.
 1. Load the environment for the competitive challenge to initialize the position and direction of the avatar.
 1. Moderator sends the “Are_you_ready?” message to the robot controller.
