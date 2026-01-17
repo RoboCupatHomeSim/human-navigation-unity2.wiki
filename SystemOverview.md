@@ -32,6 +32,6 @@ The flow of the competitive challenge is outlined below.
 1. Session ends.
    - If no sessions are left, the moderator sends “Mission_complete” message to the robot controller.
    - If any sessions are left:
-      1. The test subject moves to the next team area and puts on the Oculus Quest 2.
+      1. The test subject moves to the next team area and puts on the Meta Quest 2.
       2. The operator presses the Go_to_next_session button. The Moderator sends “Go_to_next_session” message to the robot controller.
       3. Return to 5.
