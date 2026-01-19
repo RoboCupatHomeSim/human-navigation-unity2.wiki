@@ -1,4 +1,4 @@
-A list of the settings file is as follows:
+A list of the settings fileS is as follows:
 1. SIGVerseConfig / HumanNavi / HumanNaviConfig.json
 1. SIGVerseConfig / HumanNavi / HumanNaviScore.json
 
@@ -24,7 +24,7 @@ https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
   <td> 4 </td><td> recoverUsingScoreFile </td><td> bool </td><td> false </td>
   <td> Read HumanNaviScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
-  <strong>true:</strong> Start from the continuation of the score file. <br>
+  <strong>true:</strong> Resume from the score file. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
