@@ -1,6 +1,6 @@
-A list of the settings fileS is as follows:
+A list of the settings files is as follows:
 1. SIGVerseConfig / HumanNavi / HumanNaviConfig.json
-1. SIGVerseConfig / HumanNavi / HumanNaviScore.json
+1. SIGVerseConfig / HumanNavi / HumanNaviScore.txt
 
 For SIGVerse configuration files, please refer to the following page.  
 https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
@@ -14,11 +14,11 @@ https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 </tr>
 <tr>
   <td> 2 </td><td> sessionTimeLimit</td><td> int </td><td> 300 </td>
-  <td> Time limit of each session [second] </td>
+  <td> Time limit of each session (seconds) </td>
 </tr>
 <tr>
   <td> 3 </td><td> maxNumberOfTrials </td><td> int </td><td> 12 </td>
-  <td> Max number of the trials </td>
+  <td> Maximum number of trials </td>
 </tr>
 <tr>
   <td> 4 </td><td> recoverUsingScoreFile </td><td> bool </td><td> false </td>
