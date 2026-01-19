@@ -1,4 +1,4 @@
-# How to Create New Environments
+# How to Create Tasks
 
 ## Configuration of Environment
 
@@ -11,7 +11,7 @@ Each environment includes 'RoomLayout', 'GraspableObjects' and 'Destinations'.
     - Duplicate an existing environment in the Unity Scene such as "LayoutX#01".
     - Change the GameObject name of the environment (e.g., "LayoutX#01" --> "LayoutZ#01").  
 The environment name should be unique. The capital letter after 'Layout' (i.e. 'X') denotes the layout of furniture.  
-The number (i.e. '#01') denote the layout of graspable objects.
+The number (i.e. '#01') denotes the layout of graspable objects.
     - Set a tag in the inspector of the duplicated environment to "Environment".
 
 1. Modification of layout of the environment
@@ -26,16 +26,16 @@ Basically, prefabs of furniture objects are in the "Assets/Competition/HumanNavi
 1. Setup of graspable objects
     - Add/duplicate/delete GameObjects under 'GraspableObjects' as child objects.  
 Prefabs of graspable objects are in the "Assets/Competition/HumanNavi/Prefabs/Graspables".  
-The graspable object have 'Rigidbody', 'Interactable(Script)', 'Human Navi Throwable(Script)', 'Velocity Estimator(Script)', and a 'Graspables' tag.
-    - Change positons and orientation of the GameObject.
+The graspable object has 'Rigidbody', 'Interactable(Script)', 'Human Navi Throwable(Script)', 'Velocity Estimator(Script)', and a 'Graspables' tag.
+    - Change position and orientation of the GameObject.
     - Set a unique GameObject name. The name should consist of a label name and ID number (e.g. "pink_cup#01").
 
 1. Setup of destination candidates
     - Duplicate the GameObject such as 'LayoutX#01/Destinations/destination#01'.  
-The GameObject have a 'Human Navi Placement Checker (Script)'.
+The GameObject has a 'Human Navi Placement Checker (Script)'.
     - Set a unique GameObject name (e.g. "destination#02").
     - Change the position/orientation of the GameObject. The scale of the GameObject should be (x,y,z)=(1,1,1).
-    - Change the size of BoxCollider. The center position shoul be (x,y,x)=(0, 0.5 * size of Y, 0).
+    - Change the size of BoxCollider. The center position should be (x,y,z)=(0, 0.5 * size of Y, 0).
 
 1. Assignment of the environment to the moderator
     - Change the size parameter of 'Environments' in the "Human Navi Session manager (Script)" of "Moderator" object.
