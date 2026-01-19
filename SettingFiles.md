@@ -2,7 +2,7 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / HumanNavi / HumanNaviConfig.json
 1. SIGVerseConfig / HumanNavi / HumanNaviScore.json
 
-For configuration files of SIGVerse please refer to the following website.  
+For SIGVerse configuration files, please refer to the following page.  
 https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 
 # HumanNaviConfig.json

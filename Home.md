@@ -11,5 +11,6 @@ Welcome to the human-navigation-unity2 wiki!
 - [Screen Layout](ScreenLayout)
 - [ROS Message](https://github.com/RoboCupatHomeSim/ros2-competition-msgs/wiki/RosMessage-HumanNavigation) (Jump to another wiki page)
 - [Setting Files](SettingFiles)
-- [Advanced Execution Procedures](AdvancedExecutionProcedures)
+- [How to Create Tasks](TaskCreation)
+- [Advanced Usage](AdvancedUsage)
 - [Remarks](Remarks)

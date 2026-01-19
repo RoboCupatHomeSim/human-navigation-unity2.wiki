@@ -7,6 +7,7 @@ The Ubuntu computer runs the rosbridge server, the SIGVerse rosbridge server, an
 
 The Human Navigation program and robot controller communicate through the basic rosbridge server, but communication with a large amount of data (sensor data, etc.) is transmitted through the SIGVerse rosbridge server.
 
+![SIGVerse with VR Device](./images/sigverse_architecture_wiki.png)
 
 # Flow
 
