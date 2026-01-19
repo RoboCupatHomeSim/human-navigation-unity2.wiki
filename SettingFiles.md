@@ -42,7 +42,7 @@ https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 
 # HumanNaviScore.txt
 
-HumanNaviScore.txt is a file recording the score output by the Human Navigation program.  
+HumanNaviScore.txt is a file recording the score output by the Human Navigation app.  
 This file records the score for the first task on the first line and the score for the second task on the second line.
 
 An example of the HumanNaviScore.txt is as follows.
