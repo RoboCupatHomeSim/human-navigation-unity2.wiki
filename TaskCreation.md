@@ -1,13 +1,11 @@
-# Advanced Execution Procedures
+# How to Create New Environments
 
-## How to Create New Environments
-
-### Configuration of Environment
+## Configuration of Environment
 
 Environments are in the Unity Scene such as "LayoutX#01".  
 Each environment includes 'RoomLayout', 'GraspableObjects' and 'Destinations'.  
 
-### Creating new environment
+## Creating new environment
 
 1. Set up a new environment object
     - Duplicate an existing environment in the Unity Scene such as "LayoutX#01".
