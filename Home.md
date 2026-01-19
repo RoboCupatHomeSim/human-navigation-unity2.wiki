@@ -1,5 +1,7 @@
 Welcome to the human-navigation-unity2 wiki!
 
+![SIGVerse with VR Device](./images/sigverse_architecture_wiki.png)
+
 ### Overview of Human navigation
 
 - [System Overview](SystemOverview)
